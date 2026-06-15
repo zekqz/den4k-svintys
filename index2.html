@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Денчик свинтус</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(180deg,#111,#000);
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+header{
+    padding:50px 20px;
+}
+
+h1{
+    font-size:3rem;
+    color:#ffd700;
+    text-shadow:0 0 20px gold;
+}
+
+.subtitle{
+    margin-top:10px;
+    color:#ff6b6b;
+}
+
+.photo{
+    margin-top:30px;
+}
+
+.photo img{
+    width:300px;
+    max-width:90%;
+    border-radius:20px;
+    border:6px solid gold;
+    box-shadow:0 0 30px gold;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0px);}
+}
+
+.card{
+    width:90%;
+    max-width:800px;
+    margin:30px auto;
+    background:#1b1b1b;
+    padding:25px;
+    border-radius:20px;
+    border:2px solid #333;
+}
+
+.card h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+.stat{
+    background:#292929;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    font-size:1.1rem;
+}
+
+.quote{
+    background:#222;
+    margin:15px 0;
+    padding:15px;
+    border-left:4px solid gold;
+    text-align:left;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:gold;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.footer{
+    margin:50px 0;
+    color:#777;
+}
+
+#result{
+    margin-top:20px;
+    font-size:24px;
+    color:#ffcc00;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐷 ДОСЬЕ НА ЛЕГЕНДУ 🐷</h1>
+
+    <p class="subtitle">
+        Объект находится под наблюдением комиссии по борьбе со свинством
+    </p>
+
+    <div class="photo">
+        <img src="Снимок экрана 2026-06-15 083703.png" alt="Друг">
+    </div>
+</header>
+
+<div class="card">
+    <h2>📋 Основная информация:</h2>
+
+    <p><b>Имя:</b> Величайший Лоутаб Даник Драник со Вкусом Дуреана</p>
+    <br>
+    <p><b>Возраст:</b> 10 лет девствиник</p>
+    <br>
+    <p><b>Класс:</b> Ультра меха мифический Свинтус</p>
+    <br>
+    <p><b>Редкость:</b> Единственный экземпляр</p>
+    <br>
+    <p><b>Страна:</b> Бульба</p>
+    <br>
+</div>
+
+<div class="card">
+    <h2>📊 Характеристики:</h2>
+
+    <div class="stat">🐷 Свинство — 100%</div>
+    <div class="stat">📉 Лоутабинг — 100%</div>
+    <div class="stat">🎮 Аутизм — 100%</div>
+    <div class="stat">🧠 IQ — Загрузка не удалась)</div>
+    <div class="stat">🧠 Хромосом — бесконечность</div>
+</div>
+
+<div class="card">
+    <h2>🏆 Достижения:</h2>
+
+    <h2><p>🏆 Самый быстрый слив катки</p>
+    <p>🏆 Почётный свин 2026</p>
+    <p>🏆 Лоутаб года</p>
+    <p>🏆 Дал сотку</p>
+    <p>🏆 Он белый</p>
+    </h2>
+</div>
+
+<div class="card">
+    <h2>💬 Известные цитаты:</h2>
+
+    <div class="quote">
+        "Он лохепе"
+        <br><br>
+        <i>Он не разу не попал...</i>
+    </div>
+
+    <div class="quote">
+        "Я знаю где хорошый лут"
+        <br><br>
+        <i>Выбрал куда падать на рандом...</i>
+    </div>
+
+    <div class="quote">
+        "Это всё пинг"
+        <br><br>
+        <i>У него был 0 пинг...</i>
+    </div>
+</div>
+
+<div class="card">
+    <h2>🔬 Научное заключение:</h2>
+
+    <p>
+        Инцест
+    </p>
+</div>
+
+<div class="card">
+    <h2>⚠️ Проверка уровня свинства</h2>
+
+    <button onclick="checkPig()">
+        Нажать для анализа
+    </button>
+
+    <div id="result"></div>
+</div>
+
+<div class="footer">
+    © Международный институт свиноведения
+</div>
+
+<script>
+function checkPig(){
+
+    const answers = [
+        "Результат: 999% свин.",
+        "Обнаружен легендарный лоутаб.",
+        "Критический уровень свинства.",
+        "Наука бессильна.",
+        "Объект слишком опасен для анализа.",
+        "Диагноз: профессиональный мем."
+    ];
+
+    const random =
+        answers[Math.floor(Math.random()*answers.length)];
+
+    document.getElementById("result").innerText = random;
+}
+</script>
+
+</body>
+<body>
+<script>
+window.onload = () => {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+
+    osc.type = "sawtooth";
+    osc.frequency.value = 800;
+
+    gain.gain.value = 1;
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.start();
+
+    setTimeout(() => {
+        osc.stop();
+    }, 5000);
+};
+</script>
+</body>
+</html>
